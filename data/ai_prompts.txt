@@ -1,0 +1,10 @@
+Exact AI prompts used
+
+Prompt 1:
+Classify these sentences according to how the word man is used in Multicultural London English: standard noun, generic/pragmatic marker, address/vocative, social relation, first-person pronoun, or unclear. Give a brief reason for each label.
+
+Prompt 2:
+Audit this classification for overlap between discourse marker/emphasis and address/vocative, and identify any categories that should be merged or manually checked.
+
+Manual revision:
+After checking the output, I merged discourse marker/emphasis and address/vocative into one category called pragmatic marker/vocative. I did this because both uses are interactional: they manage emphasis, stance, or address, rather than referring literally to an adult male. I also checked noisy transcript rows and noted that the first-person pronominal use of man was absent in this 50-sentence sample.
